@@ -1,4 +1,4 @@
-#gForce Armband 100 User Guide
+# gForce Armband 100 User Guide
 
 June 15th, 2017
 
@@ -10,7 +10,7 @@ MEMS with a refresh rate of 50Hz (100Hz will be supported).
 
 ## Predefined Gestures
 The six predefined gestures are:
-* _Fist
+* _Fist_
 * _Spread Fingers_
 * _Wave In_
 * _Wave Out_
