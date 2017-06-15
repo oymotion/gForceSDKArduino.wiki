@@ -1,4 +1,3 @@
-[gForce User Guide](/gForceUserGuide)
+[gForce 100 User Guide](gForceUserGuide)
 
-[gForce Embedded Suite User Guide](/gForceEmbeddedSuiteUserGuide)
-
+[gForce 100 Embedded Suite User Guide](gForce100EmbeddedSuiteUserGuide)
