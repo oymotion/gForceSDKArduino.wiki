@@ -1,9 +1,9 @@
-# gForce Armband 100 User Guide
+# gForce 100 Armband User Guide
 
 June 15th, 2017
 
 ## Overview
-gForce Armband is a smart wearable device designed to recognize gestures
+gForce 100 Armband is a smart wearable device designed to recognize gestures
 according to the sEMG signals when the user wears it on one of his/her forearms.
 It also calculates orientation data in quaternions from its built-in 9-axis
 MEMS with a refresh rate of 50Hz (100Hz will be supported).
@@ -22,15 +22,15 @@ Note:
 > '_Relax_' gesture.
 
 ## Instructions to Wearing and Performing Gestures
-Please refer to the [Gesture Performing Instruction Video](http://video.tudou.com/v/XMjQ2NjgxNzE1Mg==.html?spm=a2hzp.8253869.0.0).
+Please refer to the [Gesture Performing Instruction Video](https://www.youtube.com/watch?v=wBsYJf0wrkk)
 
 ## Turning on/off
 - Turn on
 
-    When the gForce Armband is off, its green light LED will be off. To turn
+    When the gForce 100 Armband is off, its green light LED will be off. To turn
     it on, simply press the button in the middle of its main block.
 
-    When the gForce Armband is powering on, it will vibrate for about 0.5 second.
+    When the gForce 100 Armband is powering on, it will vibrate for about 0.5 second.
     After successfully powering on, the green light LED will flash every 2
     seconds.
 
@@ -39,16 +39,16 @@ Please refer to the [Gesture Performing Instruction Video](http://video.tudou.co
 
 - Turn off
 
-    When the gForce Armband is on, pressing and holding the button for about 5
+    When the gForce 100 Armband is on, pressing and holding the button for about 5
     seconds and then releasing will turn it off. The green LED being off
     indicates the device has been turned off successfully.
 
 **Note**:
-> If gForce Armband is not in use, please turn it off. Right now the
+> If gForce 100 Armband is not in use, please turn it off. Right now the
 > auto-low-power mode is not implemented yet.
 
 ## Re-charging
-gForce Armband is equipped with Li-ion battery (200mAh). The USB port on
+gForce 100 Armband is equipped with Li-ion battery (200mAh). The USB port on
 the main block is used for battery re-charging.
 
 During re-charging, the red light LED on the main block is on. Re-charging will
@@ -56,7 +56,7 @@ maximally take 2 hours, and after re-charging completes, the red light LED is
 turned off.
 
 **Note**:
->gForce Armband is NOT designed to work during re-charging, as this brings in
+>gForce 100 Armband is NOT designed to work during re-charging, as this brings in
 >electrical noise which contaminates the weak EMG biometric signals.
 
 ## Status Indications
@@ -68,4 +68,4 @@ turned off.
   other BLE central device), the green light LED flashed in a much higher
   frequency.
 
-- The Armband will vibrate for about 100ms when a gesture is recognized.
+- The device will vibrate for about 100ms when a gesture is recognized.
