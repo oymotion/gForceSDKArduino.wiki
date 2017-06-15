@@ -6,7 +6,9 @@ June 15th, 2017
 gForce 100 Armband is a smart wearable device designed to recognize gestures
 according to the sEMG signals when the user wears it on one of his/her forearms.
 It also calculates orientation data in quaternions from its built-in 9-axis
-MEMS with a refresh rate of 50Hz (100Hz will be supported).
+MEMS at a refresh rate of 50Hz (100Hz will be supported).
+
+![gForce100Armband](images/gForce100Armband.jpg)
 
 ## Predefined Gestures
 The six predefined gestures are:
