@@ -21,8 +21,8 @@ Note:
 > When both your arm and hand are at a rest state, it will be recognized as a
 > '_Relax_' gesture.
 
-## Guide to Perform Gestures
-Please refer to the gesture instruction video.
+## Instructions to Wearing and Performing Gestures
+Please refer to the [Gesture Performing Instruction Video](http://video.tudou.com/v/XMjQ2NjgxNzE1Mg==.html?spm=a2hzp.8253869.0.0).
 
 ## Turning on/off
 - Turn on
